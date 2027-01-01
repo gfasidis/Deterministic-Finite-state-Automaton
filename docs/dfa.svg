@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="252" viewBox="0 0 760 252" role="img" aria-labelledby="title desc">
+<title id="title">Transitions in file.txt</title>
+<desc id="desc">Start at 1. Each b leads to 1. On a, move from 1 to 2, from 2 to 3, or stay at 3. States 2 and 3 accept.</desc>
+<rect width="760" height="252" fill="#f6f9fc" rx="14"/>
+<g fill="none" stroke="#334963" stroke-width="2.2">
+<path d="M48 118H121"/><path d="M142 87C96 10 225 10 180 87"/>
+<path d="M197 110H355"/><path d="M431 118H589"/>
+<path d="M608 87C562 10 691 10 646 87"/>
+<path d="M365 143Q277 201 189 143"/>
+<path d="M615 153C540 256 248 256 161 156"/>
+</g>
+<g fill="#334963"><path d="M124 118l-15 -7v14Z M358 110l-15 -7v14Z M591 118l-15 -7v14Z M181 88l1 -17 13 8Z M647 88l1 -17 13 8Z M188 142l17 3 -8 12Z M161 155l16 7 -11 9Z"/></g>
+<g stroke-width="2.5"><circle cx="161" cy="118" r="35" fill="#e1edff" stroke="#285792"/>
+<g stroke="#087667" fill="#d6f5eb"><circle cx="394" cy="118" r="35"/><circle cx="394" cy="118" r="29"/><circle cx="627" cy="118" r="35"/><circle cx="627" cy="118" r="29"/></g></g>
+<g font-family="Arial,sans-serif" text-anchor="middle" fill="#142d47" font-weight="bold" font-size="24">
+<text x="161" y="126">1</text><text x="394" y="126">2</text><text x="627" y="126">3</text>
+<g font-size="19"><text x="161" y="26">b</text><text x="277" y="99">a</text><text x="510" y="107">a</text><text x="627" y="26">a</text><text x="277" y="161">b</text><text x="394" y="219">b</text></g>
+<text x="80" y="104" font-size="14">START</text></g></svg>
